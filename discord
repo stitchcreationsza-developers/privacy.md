@@ -1,0 +1,83 @@
+# 🔒 Privacy Policy
+**Onelife Developers Patreon Sub Discord Bot**
+
+_Last updated: October 4, 2025_
+
+---
+
+## 1. Introduction
+This Privacy Policy explains how the **Onelife Developers Patreon Sub Discord Bot** (“the Bot”) collects, uses, and protects information about users. By using the Bot, you consent to the practices described in this policy.
+
+---
+
+## 2. Information We Collect
+The Bot collects **only the minimal data necessary** to provide its services:
+- **Discord User ID** (used to assign and remove roles)  
+- **Patreon Tier Information** (used to verify subscription status and apply perks)
+
+---
+
+## 3. Information We Do Not Collect
+The Bot **does not collect** or store:
+- Personal details (name, email, address, etc.)  
+- Financial information (credit card details, payment methods, billing history)  
+- Messages, conversations, or server content from Discord  
+
+All payments and sensitive information are handled directly by **Patreon** and are subject to their privacy policy.
+
+---
+
+## 4. How We Use Information
+The Bot uses collected data strictly to:
+- ✅ Maintain an updated list of active Patreon supporters  
+
+No data is sold, shared, or used outside of these functions.
+
+---
+
+## 5. Data Storage & Retention
+- Data is stored temporarily while your Patreon subscription is active.  
+- When your subscription ends, the Bot automatically removes your data (role assignments, tier information).  
+- No long-term storage or archiving is performed.
+
+---
+
+## 6. Data Security
+We take measures to protect your data:
+- Access is limited to Bot functionality only  
+- No third-party sharing or sale of data  
+- Minimal data collection by design  
+
+However, you acknowledge that no system is 100% secure, and the Bot is provided **“as-is”**.
+
+---
+
+## 7. Third-Party Services
+The Bot integrates with:
+- **Discord** (for role management and user identification)  
+- **Patreon** (for subscription verification)  
+
+Both services have their own Terms and Privacy Policies, which apply in addition to this policy.
+
+---
+
+## 8. Your Rights
+As a user, you have the right to:
+- Request removal of your data (which may also revoke Bot-related perks)  
+- Disconnect Patreon from Discord at any time  
+- Stop using the Bot, which will automatically end data collection
+
+---
+
+## 9. Changes to This Policy
+This Privacy Policy may be updated periodically. Any changes will be posted in the **Discord server** and/or **GitHub repository**. Continued use of the Bot after updates means you accept the revised policy.
+
+---
+
+## 10. Contact
+If you have questions or requests about your data:  
+📩 Contact us via Email at stitchcreationsza@gmail.com  
+
+---
+
+⚠️ **By using the Bot, you acknowledge and agree to this Privacy Policy.**
